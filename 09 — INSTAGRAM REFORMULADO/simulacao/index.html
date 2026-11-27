@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instagram reformulado · Ato Social</title>
+<link rel="stylesheet" href="ig.css">
+<style>
+ body{margin:0;min-height:100vh;background:#FCEFC7;font-family:"Avenir Next",Avenir,Nunito,sans-serif;color:#2D2A6E;display:grid;grid-template-columns:minmax(260px,420px) auto;gap:60px;align-items:center;justify-content:center;padding:40px 16px;box-sizing:border-box}
+ h1{font-size:44px;line-height:1.02;margin:0 0 18px;letter-spacing:-1px}
+ h1 em{font-family:"Iowan Old Style",Georgia,serif;font-weight:400;background:#F6C445;padding:0 .12em}
+ p{font-size:17px;line-height:1.5} li{margin:6px 0;font-size:16px}
+ .k{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#A4492C}
+ .aviso{background:#FFF9EE;border-radius:14px;padding:14px 16px;font-size:14px}
+ @media (max-width:860px){ body{grid-template-columns:1fr;justify-items:center} .phone{transform:scale(.92)} }
+</style></head><body>
+<div>
+ <div class="k">Athenia Studio · proposta</div>
+ <h1>O novo Instagram da <em>Ato Social</em></h1>
+ <p>Simulação navegável do perfil reformulado. Experimente:</p>
+ <ul><li>tocar na foto de perfil para ver os Stories do dia;</li><li>abrir um destaque;</li><li>abrir posts e deslizar os carrosséis (setas ou arrastando);</li><li>ler as legendas completas (“mais”);</li><li>trocar para a aba de Reels.</li></ul>
+ <p class="aviso">Interface ilustrativa, sem conexão com a conta real. Números de seguidores e curtidas foram ocultados de propósito.</p>
+</div>
+<div id="ig"></div>
+<script>var BASE_IMG='img/';</script>
+<script src="dados/pecas-base.js"></script><script src="dados/pecas-posts.js"></script><script src="dados/pecas-carrosseis.js"></script><script src="dados/pecas-stories.js"></script>
+<script src="ig.js"></script>
+<script>var sim=IGSim.mount(document.getElementById('ig'),{base:'img/pecas/',logo:'img/logo-original-simbolo.png',video:{'reels-01':'../../08 — REELS E VÍDEOS/previa-reels-manifesto-ato-a-ato.mp4'}});
+document.addEventListener('keydown',function(e){ var r=document.getElementById('ig'); if(r._igNav&&(e.key==='ArrowRight'||e.key==='ArrowLeft')) r._igNav(e.key==='ArrowRight'?1:-1); });</script>
+</body></html>

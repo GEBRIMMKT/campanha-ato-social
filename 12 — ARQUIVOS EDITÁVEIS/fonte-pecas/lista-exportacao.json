@@ -1,0 +1,542 @@
+[
+ {
+  "id": "post-01",
+  "w": 1080,
+  "h": 1350,
+  "out": "04 — POSTS ESTÁTICOS/post-01 — Lançamento da campanha.png"
+ },
+ {
+  "id": "post-02",
+  "w": 1080,
+  "h": 1350,
+  "out": "04 — POSTS ESTÁTICOS/post-02 — 90 crianças.png"
+ },
+ {
+  "id": "post-03",
+  "w": 1080,
+  "h": 1350,
+  "out": "04 — POSTS ESTÁTICOS/post-03 — O almoço de hoje.png"
+ },
+ {
+  "id": "post-04",
+  "w": 1080,
+  "h": 1350,
+  "out": "04 — POSTS ESTÁTICOS/post-04 — Quem faz o ato.png"
+ },
+ {
+  "id": "post-05",
+  "w": 1080,
+  "h": 1350,
+  "out": "04 — POSTS ESTÁTICOS/post-05 — Doação recorrente.png"
+ },
+ {
+  "id": "post-06",
+  "w": 1080,
+  "h": 1350,
+  "out": "04 — POSTS ESTÁTICOS/post-06 — Voluntariado.png"
+ },
+ {
+  "id": "post-07",
+  "w": 1080,
+  "h": 1350,
+  "out": "04 — POSTS ESTÁTICOS/post-07 — Assine um ato (empresas).png"
+ },
+ {
+  "id": "post-08",
+  "w": 1080,
+  "h": 1350,
+  "out": "04 — POSTS ESTÁTICOS/post-08 — Comunidade.png"
+ },
+ {
+  "id": "post-09",
+  "w": 1080,
+  "h": 1350,
+  "out": "04 — POSTS ESTÁTICOS/post-09 — Compartilhar também é um ato.png"
+ },
+ {
+  "id": "car-01-p1",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-01 — Um dia em atos/página 01.png"
+ },
+ {
+  "id": "car-01-p2",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-01 — Um dia em atos/página 02.png"
+ },
+ {
+  "id": "car-01-p3",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-01 — Um dia em atos/página 03.png"
+ },
+ {
+  "id": "car-01-p4",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-01 — Um dia em atos/página 04.png"
+ },
+ {
+  "id": "car-01-p5",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-01 — Um dia em atos/página 05.png"
+ },
+ {
+  "id": "car-01-p6",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-01 — Um dia em atos/página 06.png"
+ },
+ {
+  "id": "car-01-p7",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-01 — Um dia em atos/página 07.png"
+ },
+ {
+  "id": "car-02-p1",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-02 — Qual vai ser o seu ato?/página 01.png"
+ },
+ {
+  "id": "car-02-p2",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-02 — Qual vai ser o seu ato?/página 02.png"
+ },
+ {
+  "id": "car-02-p3",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-02 — Qual vai ser o seu ato?/página 03.png"
+ },
+ {
+  "id": "car-02-p4",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-02 — Qual vai ser o seu ato?/página 04.png"
+ },
+ {
+  "id": "car-02-p5",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-02 — Qual vai ser o seu ato?/página 05.png"
+ },
+ {
+  "id": "car-02-p6",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-02 — Qual vai ser o seu ato?/página 06.png"
+ },
+ {
+  "id": "car-03-p1",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-03 — Atos do mês (transparência)/página 01.png"
+ },
+ {
+  "id": "car-03-p2",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-03 — Atos do mês (transparência)/página 02.png"
+ },
+ {
+  "id": "car-03-p3",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-03 — Atos do mês (transparência)/página 03.png"
+ },
+ {
+  "id": "car-03-p4",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-03 — Atos do mês (transparência)/página 04.png"
+ },
+ {
+  "id": "car-03-p5",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-03 — Atos do mês (transparência)/página 05.png"
+ },
+ {
+  "id": "car-03-p6",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-03 — Atos do mês (transparência)/página 06.png"
+ },
+ {
+  "id": "car-04-p1",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-04 — Nossa história/página 01.png"
+ },
+ {
+  "id": "car-04-p2",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-04 — Nossa história/página 02.png"
+ },
+ {
+  "id": "car-04-p3",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-04 — Nossa história/página 03.png"
+ },
+ {
+  "id": "car-04-p4",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-04 — Nossa história/página 04.png"
+ },
+ {
+  "id": "car-04-p5",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-04 — Nossa história/página 05.png"
+ },
+ {
+  "id": "car-04-p6",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-04 — Nossa história/página 06.png"
+ },
+ {
+  "id": "car-05-p1",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-05 — Manifesto Ato a ato/página 01.png"
+ },
+ {
+  "id": "car-05-p2",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-05 — Manifesto Ato a ato/página 02.png"
+ },
+ {
+  "id": "car-05-p3",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-05 — Manifesto Ato a ato/página 03.png"
+ },
+ {
+  "id": "car-05-p4",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-05 — Manifesto Ato a ato/página 04.png"
+ },
+ {
+  "id": "car-05-p5",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-05 — Manifesto Ato a ato/página 05.png"
+ },
+ {
+  "id": "car-05-p6",
+  "w": 1080,
+  "h": 1350,
+  "out": "05 — CARROSSÉIS/car-05 — Manifesto Ato a ato/página 06.png"
+ },
+ {
+  "id": "story-01",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-01 — Bom dia na creche.png"
+ },
+ {
+  "id": "story-02",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-02 — Bastidores da rotina.png"
+ },
+ {
+  "id": "story-03",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-03 — Atividade do dia.png"
+ },
+ {
+  "id": "story-04",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-04 — Primeiras vezes.png"
+ },
+ {
+  "id": "story-05",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-05 — O almoço de hoje.png"
+ },
+ {
+  "id": "story-06",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-06 — Quem faz o ato (equipe).png"
+ },
+ {
+  "id": "story-07",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-07 — Lista de atos da semana.png"
+ },
+ {
+  "id": "story-08",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-08 — Meta de arrecadação.png"
+ },
+ {
+  "id": "story-09",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-09 — Doação recorrente.png"
+ },
+ {
+  "id": "story-10",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-10 — Convite ao voluntariado.png"
+ },
+ {
+  "id": "story-11",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-11 — Agradecimento ao doador.png"
+ },
+ {
+  "id": "story-12",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-12 — Empresa parceira.png"
+ },
+ {
+  "id": "story-13",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-13 — Transparência (Atos do mês).png"
+ },
+ {
+  "id": "story-14",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-14 — Natal (data comemorativa).png"
+ },
+ {
+  "id": "story-15",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-15 — Evento- Ato aberto.png"
+ },
+ {
+  "id": "story-16",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-16 — Enquete.png"
+ },
+ {
+  "id": "story-17",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-17 — Quiz.png"
+ },
+ {
+  "id": "story-18",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-18 — Caixa de perguntas.png"
+ },
+ {
+  "id": "story-19",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-19 — Repost do feed.png"
+ },
+ {
+  "id": "story-20",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Individuais/story-20 — Contagem para o lançamento.png"
+ },
+ {
+  "id": "seq-a1",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Sequências/Sequência A — Um ato por dia/seq-a1 — A1 · Pergunta.png"
+ },
+ {
+  "id": "seq-a2",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Sequências/Sequência A — Um ato por dia/seq-a2 — A2 · Os atos.png"
+ },
+ {
+  "id": "seq-a3",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Sequências/Sequência A — Um ato por dia/seq-a3 — A3 · Escala.png"
+ },
+ {
+  "id": "seq-a4",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Sequências/Sequência A — Um ato por dia/seq-a4 — A4 · Chamada.png"
+ },
+ {
+  "id": "seq-b1",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Sequências/Sequência B — Necessidade da semana/seq-b1 — B1 · Gancho.png"
+ },
+ {
+  "id": "seq-b2",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Sequências/Sequência B — Necessidade da semana/seq-b2 — B2 · Contexto.png"
+ },
+ {
+  "id": "seq-b3",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Sequências/Sequência B — Necessidade da semana/seq-b3 — B3 · Como ajudar.png"
+ },
+ {
+  "id": "seq-b4",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Sequências/Sequência B — Necessidade da semana/seq-b4 — B4 · Retorno.png"
+ },
+ {
+  "id": "seq-c1",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Sequências/Sequência C — Voluntário por um dia/seq-c1 — C1 · Convite.png"
+ },
+ {
+  "id": "seq-c2",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Sequências/Sequência C — Voluntário por um dia/seq-c2 — C2 · O que faz.png"
+ },
+ {
+  "id": "seq-c3",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Sequências/Sequência C — Voluntário por um dia/seq-c3 — C3 · Como funciona.png"
+ },
+ {
+  "id": "seq-c4",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Sequências/Sequência C — Voluntário por um dia/seq-c4 — C4 · Chamada.png"
+ },
+ {
+  "id": "modelo-01",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Modelos reutilizáveis/modelo-01 — Modelo · Bom dia.png"
+ },
+ {
+  "id": "modelo-02",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Modelos reutilizáveis/modelo-02 — Modelo · O almoço de hoje.png"
+ },
+ {
+  "id": "modelo-03",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Modelos reutilizáveis/modelo-03 — Modelo · Necessidade.png"
+ },
+ {
+  "id": "modelo-04",
+  "w": 1080,
+  "h": 1920,
+  "out": "06 — STORIES/Modelos reutilizáveis/modelo-04 — Modelo · Obrigado.png"
+ },
+ {
+  "id": "dest-01",
+  "w": 1080,
+  "h": 1920,
+  "out": "07 — DESTAQUES/Capas (1080x1920)/dest-01 — Conheça.png"
+ },
+ {
+  "id": "dest-02",
+  "w": 1080,
+  "h": 1920,
+  "out": "07 — DESTAQUES/Capas (1080x1920)/dest-02 — Doe.png"
+ },
+ {
+  "id": "dest-03",
+  "w": 1080,
+  "h": 1920,
+  "out": "07 — DESTAQUES/Capas (1080x1920)/dest-03 — Um dia.png"
+ },
+ {
+  "id": "dest-04",
+  "w": 1080,
+  "h": 1920,
+  "out": "07 — DESTAQUES/Capas (1080x1920)/dest-04 — Voluntários.png"
+ },
+ {
+  "id": "dest-05",
+  "w": 1080,
+  "h": 1920,
+  "out": "07 — DESTAQUES/Capas (1080x1920)/dest-05 — Empresas.png"
+ },
+ {
+  "id": "dest-06",
+  "w": 1080,
+  "h": 1920,
+  "out": "07 — DESTAQUES/Capas (1080x1920)/dest-06 — Contas.png"
+ },
+ {
+  "id": "dest-07",
+  "w": 1080,
+  "h": 1920,
+  "out": "07 — DESTAQUES/Capas (1080x1920)/dest-07 — Visite.png"
+ },
+ {
+  "id": "dest-08",
+  "w": 1080,
+  "h": 1920,
+  "out": "07 — DESTAQUES/Capas (1080x1920)/dest-08 — Natal.png"
+ },
+ {
+  "id": "reels-01",
+  "w": 1080,
+  "h": 1920,
+  "out": "08 — REELS E VÍDEOS/Capas de Reels/reels-01 — Manifesto Ato a ato.png"
+ },
+ {
+  "id": "reels-02",
+  "w": 1080,
+  "h": 1920,
+  "out": "08 — REELS E VÍDEOS/Capas de Reels/reels-02 — Um dia em 30 segundos.png"
+ },
+ {
+  "id": "reels-03",
+  "w": 1080,
+  "h": 1920,
+  "out": "08 — REELS E VÍDEOS/Capas de Reels/reels-03 — Quem faz o ato.png"
+ },
+ {
+  "id": "reels-04",
+  "w": 1080,
+  "h": 1920,
+  "out": "08 — REELS E VÍDEOS/Capas de Reels/reels-04 — O almoço de hoje.png"
+ },
+ {
+  "id": "reels-05",
+  "w": 1080,
+  "h": 1920,
+  "out": "08 — REELS E VÍDEOS/Capas de Reels/reels-05 — Primeiras vezes.png"
+ },
+ {
+  "id": "reels-06",
+  "w": 1080,
+  "h": 1920,
+  "out": "08 — REELS E VÍDEOS/Capas de Reels/reels-06 — Perguntas que vocês fazem.png"
+ }
+]

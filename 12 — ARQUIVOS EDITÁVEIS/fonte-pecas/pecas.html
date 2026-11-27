@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Peças · Ato a ato</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="marca.css"><link rel="stylesheet" href="pecas.css">
+<style>
+ body{background:#e9e4da}
+ body.solo{background:transparent}
+ .gal{display:flex;flex-wrap:wrap;gap:28px;padding:28px;font:600 14px var(--f-sans);color:#333}
+ .gal figure{display:flex;flex-direction:column;gap:8px}
+ .gal .fr{overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.15);border-radius:6px}
+ .gal h2{width:100%;font:800 26px var(--f-sans);color:var(--anil);margin-top:20px}
+</style>
+</head><body>
+<script src="pecas-base.js"></script>
+<script src="pecas-posts.js"></script>
+<script src="pecas-carrosseis.js"></script>
+<script src="pecas-stories.js"></script>
+<script src="pecas-decor.js"></script>
+<script>
+/* Lista única de peças para renderizar / exportar */
+function listaPecas(){
+  var L=[];
+  (window.POSTS||[]).forEach(function(p){ L.push({id:p.id,w:1080,h:1350,html:p.html,grupo:'Posts estáticos',nome:p.nome}); });
+  (window.CARROSSEIS||[]).forEach(function(c){ c.paginas.forEach(function(pg,i){ L.push({id:c.id+'-p'+(i+1),w:1080,h:1350,html:pg,grupo:'Carrossel · '+c.nome,nome:'pág. '+(i+1)}); }); });
+  (window.STORIES||[]).forEach(function(s){ L.push({id:s.id,w:1080,h:1920,html:s.html,grupo:'Stories · '+(s.grupo||''),nome:s.nome}); });
+  (window.DESTAQUES||[]).forEach(function(d){ L.push({id:d.id,w:1080,h:1920,html:d.html,grupo:'Capas de destaques',nome:d.nome}); });
+  (window.REELS||[]).forEach(function(r){ L.push({id:r.id,w:1080,h:1920,html:r.html,grupo:'Capas de Reels',nome:r.nome}); });
+  return L;
+}
+var L=listaPecas(), alvo=decodeURIComponent(location.hash.slice(1));
+if(alvo){
+  var p=L.filter(function(x){return x.id===alvo;})[0];
+  document.body.className='solo';
+  document.body.innerHTML = p ? '<div class="pc" style="width:'+p.w+'px;height:'+p.h+'px">'+p.html()+((window.DECOR||{})[p.id]||'')+'</div>' : 'peça não encontrada: '+alvo;
+} else {
+  var h='<div class="gal">', g='', fg=new URLSearchParams(location.search).get('g');
+  L.forEach(function(p){ if(fg && p.grupo.indexOf(fg)<0) return; if(p.grupo!==g){ g=p.grupo; h+='<h2>'+g+'</h2>'; } var s=p.h>1400?.22:.3;
+    h+='<figure><div class="fr" style="width:'+p.w*s+'px;height:'+p.h*s+'px"><div class="pc" style="width:'+p.w+'px;height:'+p.h+'px;transform:scale('+s+');transform-origin:0 0">'+p.html()+((window.DECOR||{})[p.id]||'')+'</div></div><figcaption><a href="#'+p.id+'" onclick="setTimeout(function(){location.reload()},10)">'+p.id+'</a> · '+p.nome+'</figcaption></figure>'; });
+  document.body.innerHTML=h+'</div>';
+}
+</script>
+</body></html>

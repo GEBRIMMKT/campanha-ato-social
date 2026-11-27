@@ -1,0 +1,23 @@
+/* ============================================================
+   ATO SOCIAL · Campanha "Ato a ato" — tokens da marca
+   Athenia Studio · proposta de comunicação
+   Paleta: base preservada do material anterior + 2 cores de apoio
+   ============================================================ */
+:root{
+  /* paleta original (material anterior) */
+  --sol:#F6C445;        /* Amarelo Sol */
+  --manteiga:#FCEFC7;   /* Manteiga */
+  --creme:#FFF9EE;      /* Creme Casa */
+  --salvia:#A8CBB4;     /* Sálvia */
+  --pessego:#F2A88B;    /* Pêssego */
+  --terracota:#A4492C;  /* Terracota */
+  /* apoio (já presentes nas peças anteriores, agora oficializadas) */
+  --anil:#2D2A6E;       /* Anil — texto e contraste; conversa com o azul da logo original */
+  --laranja:#EE6A3C;    /* Laranja Ato — chamadas para ação e energia */
+  --tinta:#23214F;      /* texto corrido sobre fundos claros */
+
+  --f-sans:"Avenir Next","Avenir","Nunito","Segoe UI",system-ui,sans-serif;
+  --f-round:"Arial Rounded MT Bold","Avenir Next","Nunito",sans-serif;
+  --f-serif:"Iowan Old Style","Hoefler Text","Georgia",serif;
+  --f-hand:"Bradley Hand","Noteworthy","Segoe Print",cursive;
+}

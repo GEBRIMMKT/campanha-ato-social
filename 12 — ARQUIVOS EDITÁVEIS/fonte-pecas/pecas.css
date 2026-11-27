@@ -1,0 +1,85 @@
+/* Peças da campanha "Ato a ato" — estilos compartilhados */
+*{box-sizing:border-box;margin:0;padding:0}
+.pc{position:relative;overflow:hidden;font-family:var(--f-sans);color:var(--anil);background:var(--creme);-webkit-font-smoothing:antialiased}
+.pc img{display:block}
+.abs{position:absolute}
+.ph{position:absolute;object-fit:cover;width:100%;height:100%}
+.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pb{filter:grayscale(1) contrast(1.05)}
+.duo{filter:grayscale(1) contrast(1.1) brightness(1.05)}
+.duo-wrap{position:absolute;inset:0;background:var(--anil)}
+.duo-wrap img{mix-blend-mode:screen;opacity:.85}
+
+/* tipografia */
+.k{font:700 26px/1.1 var(--f-sans);letter-spacing:5px;text-transform:uppercase}
+.h1{font-weight:800;font-size:104px;line-height:.98;letter-spacing:-2.5px}
+.h2{font-weight:800;font-size:84px;line-height:1;letter-spacing:-2px}
+.h3{font-weight:800;font-size:64px;line-height:1.02;letter-spacing:-1.5px}
+.h4{font-weight:700;font-size:46px;line-height:1.1;letter-spacing:-.5px}
+.p{font-weight:500;font-size:36px;line-height:1.32}
+.ps{font-weight:500;font-size:30px;line-height:1.35}
+.round{font-family:var(--f-round);font-weight:400;letter-spacing:-1px}
+/* palavra de destaque: só a serifada itálica, na mesma cor e no mesmo tamanho do título (sem caixa colorida) */
+.hl{font-family:var(--f-serif);font-style:italic;font-weight:400;letter-spacing:-.5px;background:none;padding:0;color:inherit}
+.it{font-family:var(--f-serif);font-style:italic;font-weight:400;letter-spacing:-1px}
+.hand{font-family:var(--f-hand);font-weight:700;letter-spacing:0}
+
+/* etiqueta de ato */
+.tag{display:inline-flex;align-items:center;gap:14px;font:700 24px/1 var(--f-sans);letter-spacing:4px;text-transform:uppercase;padding:15px 24px 14px;border-radius:99px;background:var(--creme);color:var(--anil);white-space:nowrap}
+.tag i{width:16px;height:16px;border-radius:50%;background:var(--laranja);flex:none}
+.tag b{font-weight:800}
+.tag.an{background:var(--anil);color:var(--creme)}.tag.an i{background:var(--sol)}
+.tag.so{background:var(--sol)}.tag.la{background:var(--laranja);color:var(--creme)}.tag.la i{background:var(--creme)}
+
+/* botões / pílulas */
+.pill{display:inline-flex;align-items:center;gap:14px;font:800 30px/1 var(--f-sans);padding:22px 34px;border-radius:99px;background:var(--anil);color:var(--creme)}
+.pill.la{background:var(--laranja)}.pill.so{background:var(--sol);color:var(--anil)}.pill.cr{background:var(--creme);color:var(--anil)}
+.pill .ar{font-size:34px}
+
+/* logo original (cliente) */
+.lg{height:74px;width:auto}
+.lgbox{display:inline-flex;align-items:center;background:var(--creme);border-radius:26px;padding:10px 18px}
+.handle{font:700 24px/1 var(--f-sans);letter-spacing:.5px}
+.ft{position:absolute;left:72px;right:72px;bottom:58px;display:flex;justify-content:space-between;align-items:center}
+
+/* formas */
+.blob1{border-radius:58% 42% 55% 45% / 48% 55% 45% 52%}
+.blob2{border-radius:42% 58% 38% 62% / 55% 40% 60% 45%}
+.arch{border-radius:999px 999px 36px 36px}
+.round-lg{border-radius:44px}
+.circ{border-radius:50%}
+.shadow{box-shadow:0 24px 60px rgba(35,33,79,.18)}
+
+/* cartões */
+.card{background:var(--creme);border-radius:36px;padding:44px}
+.note{background:var(--creme);border-radius:28px;padding:30px 34px;box-shadow:0 18px 40px rgba(35,33,79,.16)}
+
+/* stickers de Stories (simulação visual da interface) */
+.stk{background:#fff;border-radius:34px;box-shadow:0 12px 40px rgba(0,0,0,.18);color:#1b1b1b;font-family:var(--f-sans)}
+.poll{width:640px;padding:34px 34px 30px;text-align:center}
+.poll .q{font:800 38px/1.15 var(--f-sans);margin-bottom:26px;color:#1b1b1b}
+.poll .op{display:block;border:2px solid #e6e6e6;border-radius:24px;padding:24px;font:700 34px/1 var(--f-sans);color:#3a7bd5;margin-top:14px;background:#fff}
+.quiz .op{color:#1b1b1b;text-align:left;display:flex;align-items:center;gap:18px}
+.quiz .op b{width:46px;height:46px;border-radius:50%;border:2px solid #ddd;display:grid;place-items:center;font-size:24px;color:#777}
+.qbox{width:640px;overflow:hidden;text-align:center}
+.qbox .top{padding:34px 30px 26px;font:800 38px/1.15 var(--f-sans);color:#fff}
+.qbox .in{margin:0 28px 28px;background:#f1f1f1;border-radius:18px;padding:24px;font:500 30px/1 var(--f-sans);color:#9a9a9a}
+.link{display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:22px;padding:22px 30px;font:800 32px/1 var(--f-sans);color:#2b6de8;text-transform:uppercase;letter-spacing:.5px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.link svg{width:36px;height:36px}
+.slider{width:620px;padding:34px 40px 40px;text-align:center}
+.slider .q{font:800 36px/1.15 var(--f-sans);margin-bottom:34px}
+.slider .tr{height:16px;border-radius:9px;background:linear-gradient(90deg,var(--laranja) 0 64%,#e9e9e9 64%);position:relative}
+.slider .tr span{position:absolute;left:64%;top:50%;transform:translate(-50%,-50%);font-size:72px}
+.count{width:620px;padding:34px;text-align:center}
+.count .t{font:800 34px/1.1 var(--f-sans);text-transform:uppercase;letter-spacing:1px;margin-bottom:20px}
+.count .d{display:flex;justify-content:center;gap:12px}
+.count .d div{background:#f1f1f1;border-radius:16px;padding:16px 18px;font:800 58px/1 var(--f-sans);min-width:94px}
+.count .d small{display:block;font:600 18px/1 var(--f-sans);color:#888;margin-top:8px}
+.count .r{margin-top:22px;font:700 28px/1 var(--f-sans);color:#2b6de8}
+.mention{display:inline-block;background:#fff;border-radius:18px;padding:16px 26px;font:800 34px/1 var(--f-sans);color:var(--laranja);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.bar{height:34px;border-radius:20px;background:rgba(45,42,110,.12);overflow:hidden;position:relative}
+.bar span{position:absolute;left:0;top:0;bottom:0;border-radius:20px;background:var(--laranja)}
+
+/* espaço reservado para modelos reutilizáveis */
+.slot{position:absolute;border:5px dashed rgba(45,42,110,.45);border-radius:40px;display:grid;place-items:center;text-align:center;font:700 30px/1.3 var(--f-sans);color:rgba(45,42,110,.7);background:repeating-linear-gradient(135deg,rgba(45,42,110,.05) 0 18px,transparent 18px 36px)}
+.ph-txt{color:var(--laranja)}

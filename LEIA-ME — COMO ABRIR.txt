@@ -1,0 +1,55 @@
+ENTREGA FINAL — ATHENIA STUDIO · Campanha “Ato a ato” para o Ato Social
+=======================================================================
+
+COMO APRESENTAR (cerca de 10 minutos)
+1. Abra a pasta "01 — APRESENTAÇÃO FINAL".
+2. Dê dois cliques em "ABRIR APRESENTAÇÃO.html". Abre no navegador (de preferência Google Chrome) e funciona sem internet.
+3. Teclas: → ou espaço = avançar · ← = voltar · F = tela cheia · M = índice · Esc = fechar janelas.
+   Os botões no canto inferior direito fazem o mesmo.
+
+OS 12 SLIDES
+01 Capa da campanha
+02 O próximo passo da comunicação
+03 Conceito criativo ............ abas: Por que funciona · Manifesto · Mensagens · Desdobramentos
+04 Identidade visual
+05 Evolução da marca ............ logo original (em uso) × proposta de evolução (conceitual, não aprovada)
+06 O novo Instagram ............. arraste o antes × depois; use o celular simulado (Stories, destaques,
+                                  posts fixados, carrosséis deslizáveis, legendas, aba de Reels)
+07 Conteúdos para o feed ........ galeria com abas: 9 posts · 5 carrosséis · 6 capas de Reels.
+                                  Clique em qualquer arte para ampliar, ler a legenda e passar as páginas
+08 Stories e relacionamento ..... abas por objetivo, sequências, modelos e destaques; tudo abre num celular
+09 O novo site .................. o site funcionando no computador e no celular, e o antes × depois
+10 Estratégia e implementação ... botão “Ver calendário de dezembro”
+11 Investimento e metas
+12 Encerramento
+
+OUTROS FORMATOS
+- PDF: "Apresentação Ato a ato — Ato Social.pdf" → 12 slides + 14 páginas de apêndice com o conteúdo de cada aba,
+  galeria e o calendário (o PDF não é interativo).
+- PowerPoint: "Apresentação Ato a ato — Ato Social.pptx" → as mesmas 26 páginas, como imagens em alta qualidade.
+- "Versão anterior (66 slides)": a versão completa anterior em PDF e PPTX, guardada para consulta.
+
+PASTAS
+02 — IDENTIDADE VISUAL ........ guia de identidade e conceito (PDF), prancha da identidade, cores e fontes (CSS), ilustrações
+03 — LOGOS .................... 1) logo original (escolhida pela cliente) · 2) primeira proposta · 3) proposta revisada
+                                 (CONCEITUAL, NÃO APROVADA) em SVG e PNG, com a versão 1 guardada · 4) evolução da marca
+04 — POSTS ESTÁTICOS .......... 9 posts 1080×1350 + legendas e objetivos
+05 — CARROSSÉIS ............... 5 carrosséis (31 páginas) + legenda e roteiro de cada um
+06 — STORIES .................. 20 individuais, 3 sequências (12 telas), 4 modelos reutilizáveis + roteiro
+07 — DESTAQUES ................ 8 capas (1080×1920 e prévia em círculo) + organização
+08 — REELS E VÍDEOS ........... prévia editada do vídeo-manifesto (53 s), vídeo original otimizado, 6 capas, roteiros
+09 — INSTAGRAM REFORMULADO .... simulação interativa (abra simulacao/index.html) + imagens
+10 — SITE REFORMULADO ......... protótipo navegável (abra site/index.html) + capturas desktop e celular
+11 — PLANEJAMENTO E CALENDÁRIO  estratégia completa (texto), planejamento em PDF, calendário de dezembro (CSV e Markdown)
+12 — ARQUIVOS EDITÁVEIS ....... fonte das peças (HTML/CSS/JS), exportadores e todos os textos
+
+IMPORTANTE ANTES DE PUBLICAR
+- Confirmar as autorizações de uso de imagem das crianças com os responsáveis.
+- Confirmar a faixa etária (o briefing dizia 0 a 5 anos; o vídeo da creche diz 6 meses a 4 anos; as peças usam o vídeo).
+- Campos entre [colchetes] (valores do relatório, nomes, datas, itens) devem ser preenchidos com dados reais.
+- Chave PIX, WhatsApp e endereço foram copiados do perfil atual: validar com a instituição.
+- Doações e formulários do site e da apresentação são SIMULAÇÕES: nada é cobrado, enviado ou armazenado.
+- O vídeo institucional atual tem a marca “At” (primeira proposta) como marca d’água: reexportar com a logo original.
+- Fontes: a apresentação usa fontes do macOS (Avenir Next, Iowan Old Style, Bradley Hand, Arial Rounded).
+  Em outro computador sem essas fontes, o navegador usa equivalentes parecidos.
+- A pasta “REFERÊNCIAS PARA O SITE” estava vazia; o site seguiu as referências de apresentação e de posts.

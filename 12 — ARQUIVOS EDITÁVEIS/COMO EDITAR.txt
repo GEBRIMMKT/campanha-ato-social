@@ -1,0 +1,40 @@
+COMO EDITAR AS PEÇAS
+====================
+
+As peças (posts, carrosséis, Stories, destaques e capas de Reels) foram feitas em HTML/CSS,
+então qualquer texto pode ser trocado num editor de texto simples (TextEdit em modo texto, VS Code etc.).
+
+fonte-pecas/
+  pecas.html ............. abre a galeria com TODAS as peças (dois cliques). Clique no código de uma peça para vê-la sozinha.
+  pecas-posts.js ......... textos, legendas e layout dos 9 posts
+  pecas-carrosseis.js .... textos e páginas dos 5 carrosséis
+  pecas-stories.js ....... Stories, sequências, modelos, capas de destaques e de Reels
+  pecas-base.js .......... funções de desenho (fio, carinhas, ícones, etiquetas, logo)
+  pecas-decor.js ......... grafismos de apoio (brilhos, flores, sóis, rabiscos) aplicados em cada peça
+  marca.css / pecas.css .. cores, fontes e estilos
+  img/ ................... fotos otimizadas (2000 px) e arquivos de marca
+  exportar.js ............ gera de novo os PNGs em tamanho real nas pastas 04 a 08
+
+Para trocar um texto: procure a frase no arquivo .js, altere entre as aspas e salve.
+Para exportar de novo (precisa do Google Chrome instalado e do Node.js):
+  cd ".../12 — ARQUIVOS EDITÁVEIS/fonte-pecas"
+  node exportar.js            (todas as peças)
+  node exportar.js post-03    (só uma peça)
+
+APRESENTAÇÃO
+- O arquivo "01 — APRESENTAÇÃO FINAL/ABRIR APRESENTAÇÃO.html" é editável: cada um dos 12 slides é um bloco <section>.
+  As galerias (posts, carrosséis, Reels, Stories, destaques) são montadas a partir dos mesmos arquivos de dados das peças.
+- Para exportar uma aba específica: abrir a apresentação com "?export=1&aba=N#slide" (ex.: ?export=1&aba=1#3 = Manifesto).
+- exportar-slides.js gera PNGs de cada slide (com a apresentação servida por um servidor local);
+  gerar-pptx.py monta o PowerPoint a partir das imagens (python3 gerar-pptx.py <pasta-jpgs> <saida.pptx>).
+
+LOGOS
+- Vetores SVG editáveis: "03 — LOGOS/3 — Proposta aprimorada (conceitual, não aprovada)/SVG (vetor editável)".
+  Abrem no Illustrator, Figma, Affinity ou no navegador.
+
+TEXTOS
+- "Textos e legendas (todas as peças).md" reúne objetivos, títulos, legendas, CTAs e roteiros.
+
+CANVA
+- Não foi possível gerar arquivos nativos do Canva. Para montar no Canva, use os PNGs como referência e as
+  fontes originais do sistema (Avenir, Catchy Mager, Bryndan Write, Atteron) com a paleta da pasta 02.
